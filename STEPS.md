@@ -1,6 +1,6 @@
 # API de utilidades
 
-Variante `{{variant}}` · seed `{{seed}}`
+Variante `a` · seed `c61c-0529`
 
 Os passos deste desafio estão na issue **Desafio SkillProof** (o README leva até ela) e salvos em
 `.github/steps/` (`1-step.md`, `2-step.md` e `3-step.md`). A cada push na `main` que altere um
