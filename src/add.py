@@ -3,4 +3,4 @@
 
 def add(a: int | float, b: int | float) -> int | float:
     """Devolve a soma de `a` e `b`."""
-    raise NotImplementedError
+    return a + b
